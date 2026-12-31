@@ -1,0 +1,54 @@
+# Launcher credits
+
+The people PengVIn names in its own README. The Blender launcher is built on their work.
+
+- 2SHY
+- AnitaNothahit
+- Arisechikun
+- Boobaloo
+- Cadyx
+- cbd
+- cerealfordinner
+- Class
+- ClosetPie
+- Communist Austin Ayers
+- d@wgson
+- Dazd
+- deadkid14
+- Dot
+- ę
+- eryk (larp)
+- Exo
+- FLOPPY
+- Florens
+- Freaknd
+- Fufunatorious
+- goldfishdev
+- Hellbound
+- HeroOfOlympus
+- Hufflez
+- igotinfected
+- Keldix
+- Kroete
+- ligmaballs
+- lobomfz
+- LOCKhart
+- luke was here :)
+- Noranumi
+- owlw
+- P@bc
+- post
+- Raptorbk45
+- Rollins
+- sandhu-s
+- Semog
+- SenNerd
+- Smimo
+- tav5c
+- umceko
+- v.v
+- Valak
+- VC12
+- volcie
+- zocram
+
